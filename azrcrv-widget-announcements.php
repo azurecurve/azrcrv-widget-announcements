@@ -3,7 +3,7 @@
  * ------------------------------------------------------------------------------
  * Plugin Name:		Widget Announcements
  * Description:		Announce holidays, events, achievements, etc. in a widget.
- * Version:			2.0.4
+ * Version:			2.0.5
  * Requires CP:		1.0
  * Requires PHP:	8.2
  * Author:			azurecurve
